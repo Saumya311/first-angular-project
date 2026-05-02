@@ -19,11 +19,6 @@ get imagepath(){
   onselectUser(){}
 }
 
-
-
-
-
-
 // export class User {
 //  // selectedUser= signal(DUMMY_USERS[0]);
 
